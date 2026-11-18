@@ -1,0 +1,36 @@
+{
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationInFrames": 180
+  },
+  "sourceLine": {
+    "opticalCenter": [456, 981]
+  },
+  "mainBar": {
+    "x": 38,
+    "y": 934,
+    "width": 854,
+    "height": 94
+  },
+  "camera": {
+    "anchor": [17, 1069],
+    "closeScale": 1.97,
+    "expectedCloseBarLeftTop": [58.37, 803.05],
+    "minimumRightCrop": 600
+  },
+  "timeline": {
+    "revealStart": 38,
+    "revealEnd": 75,
+    "mediumLast": 104,
+    "closeFirst": 105,
+    "shakeStart": 114,
+    "shakeEnd": 126
+  },
+  "tolerance": {
+    "opticalCenterX": 10,
+    "opticalCenterY": 1,
+    "closeBarLeftTop": 2
+  }
+}

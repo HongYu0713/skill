@@ -1,0 +1,6 @@
+interface:
+  display_name: "文章关键词视觉对齐动效"
+  short_description: "按需生成原文同位黑条、逐字落下、共享相机与锚点特写动效"
+  default_prompt: "使用 $article-keyword-callout 为合适的文档镜头制作文章关键词视觉对齐动效；若用户尚未选择此风格，先询问一次，不要默认用于整条视频。"
+policy:
+  allow_implicit_invocation: true
